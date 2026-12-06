@@ -5,9 +5,9 @@
   This example code is in the public domain.
  */
  
-// Pin 13 has an LED connected on most Arduino boards.
+// Pin 12 has an LED connected on most Arduino boards.
 // give it a name:
-int led = 13;
+int led = 12;
 
 // the setup routine runs once when you press reset:
 void setup() {                
